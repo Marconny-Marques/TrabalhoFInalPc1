@@ -1,2 +1,3 @@
-# TrabalhoFInalPc1
- 
+Este projeto é um Trabalho da disciplina de Programação de Computadores I (PC I). O objetivo principal foi demonstrar o domínio de conceitos fundamentais da linguagem C, com ênfase em Estruturas de Dados Dinâmicas, Modularização, Manipulação de Arquivos e Implementação de Algoritmos Eficientes.
+
+O sistema implementa um gerenciador de biblioteca robusto, capaz de armazenar e manipular um catálogo de livros utilizando um vetor dinâmico.

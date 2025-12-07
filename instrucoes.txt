@@ -1,0 +1,39 @@
+=========================================================
+INSTRUÇÕES DE COMPILAÇÃO E EXECUÇÃO
+=========================================================
+
+PROJETO: Gerenciador de Vetor Dinâmico de Livros
+CURSO: Ciência da Computação
+AUTOR: Marconny Marques
+
+---------------------------------------------------------
+1. COMPILAÇÃO
+---------------------------------------------------------
+Este projeto utiliza um Makefile para automatizar a compilação.
+Certifique-se de ter o compilador GCC instalado em seu sistema (Linux/macOS) 
+ou um ambiente compatível (como MinGW no Windows).
+
+Passos:
+1. Navegue até o diretório raiz do projeto onde o arquivo 'Makefile' está localizado.
+2. Execute o comando:
+   make
+
+   Isso irá compilar todos os módulos (.c) e gerar o executável 'gerenciador_livros'.
+
+---------------------------------------------------------
+2. EXECUÇÃO
+---------------------------------------------------------
+Após a compilação, execute o programa com o comando:
+./gerenciador_livros
+
+O sistema tentará carregar dados de 'livros.dat' (binário) e, se falhar, tentará 'livros.txt' (texto) ao iniciar.
+
+---------------------------------------------------------
+3. LIMPEZA
+---------------------------------------------------------
+Para remover os arquivos objeto (.o) e o executável gerado:
+make clean
+
+Para remover os arquivos temporários, o executável e os arquivos de dados (.txt, .dat):
+make clean_all
+=========================================================
